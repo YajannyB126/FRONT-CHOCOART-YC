@@ -1,4 +1,3 @@
-// app/ScreensUser/cartScreen.jsx
 import React, { useState, useEffect } from "react";
 import { View, Text, FlatList } from "react-native";
 import {

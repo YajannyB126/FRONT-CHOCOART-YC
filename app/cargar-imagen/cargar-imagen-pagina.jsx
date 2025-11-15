@@ -74,14 +74,6 @@ export default function CargarImagenPagina() {
         },
       }} />
 
-      {/* <Appbar.Header>
-        <Appbar.BackAction onPress={() => { }} />
-        <Appbar.Content title="Title" />
-        <Appbar.Action icon="magnify" onPress={() => { }} />
-
-      </Appbar.Header> */}
-
-
 
       <ScrollView>
 

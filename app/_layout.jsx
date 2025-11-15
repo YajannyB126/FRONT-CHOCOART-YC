@@ -1,4 +1,3 @@
-// app/_layout.jsx
 import { Stack } from 'expo-router';
 import { CartProvider } from './ScreensUser/productCard';
 import { Provider as PaperProvider } from 'react-native-paper';

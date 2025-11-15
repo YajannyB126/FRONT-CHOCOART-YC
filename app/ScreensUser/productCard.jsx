@@ -1,4 +1,3 @@
-// app/ScreensUser/productCard.jsx
 import React, { createContext, useContext, useState, useEffect } from "react";
 import {
   View,
@@ -147,7 +146,7 @@ export const CartProvider = ({ children }) => {
         totalItems,
         cargarCarritoDesdeAPI,
         cargando,
-        usuarioId,       // ✅ añadido
+        usuarioId,      
         setUsuarioId,
       }}
     >

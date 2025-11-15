@@ -1,4 +1,3 @@
-// services/productoService.js
 import { cliente } from "../config/cliente";
 
 export const listarProductosDestacados = async (limite = 6) => {

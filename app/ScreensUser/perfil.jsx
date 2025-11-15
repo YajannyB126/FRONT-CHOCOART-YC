@@ -43,7 +43,7 @@ export default function Perfil() {
     cargarPerfilUsuario();
   }, []);
 
-  // ✅ ACTUALIZAR PEDIDOS AL REGRESAR A LA PANTALLA PERFIL
+  // ACTUALIZAR PEDIDOS AL REGRESAR A LA PANTALLA PERFIL
   useFocusEffect(
     React.useCallback(() => {
       if (usuario?.id) {

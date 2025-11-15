@@ -1,4 +1,3 @@
-// services/pedidoService.js
 import { cliente } from '../config/cliente';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
@@ -11,7 +10,7 @@ async function getAuthHeaders() {
   };
 }
 
-// Crear nuevo pedido - MEJORADA
+// Crear nuevo pedido 
 export const crearPedido = async (pedidoData) => {
   try {
     const headers = await getAuthHeaders();
@@ -24,9 +23,9 @@ export const crearPedido = async (pedidoData) => {
     
     return response.data;
   } catch (error) {
-    console.error('❌ Error al crear pedido:', error);
-    console.error('❌ Detalles del error:', error.response?.data);
-    console.error('❌ Status del error:', error.response?.status);
+    console.error('Error al crear pedido:', error);
+    console.error('Detalles del error:', error.response?.data);
+    console.error('Status del error:', error.response?.status);
     throw error;
   }
 };
